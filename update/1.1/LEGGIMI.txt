@@ -1,0 +1,37 @@
+DOpus Ultimate 1.1 (28 dicembre 2026)
+=====================================
+
+Gestore di file a due finestre per la Vampire V4 (68080), di tommysammy.
+
+Requisiti
+---------
+- Vampire V4 con AmigaOS 3.2, schermo a 15, 16 o 24 bit
+- Archivi: xadmaster.library, e lha, lzx, zip o 7za in C:
+- Aggiornamenti: TCP/IP (p. es. Roadshow) e AmiSSL 5
+
+Installazione
+-------------
+- Copiare il cassetto DOpusUltimate dove si vuole.
+- Basta copiarlo sopra una versione vecchia. Impostazioni, segnalibri e
+  pulsanti personali restano.
+
+Novità della 1.1
+----------------
+- Gli aggiornamenti arrivano da soli: all'avvio DOpus cerca una versione
+  più recente, la controlla e la installa. È attiva dal prossimo avvio.
+- Nove lingue, si cambiano con clic destro nella lista, Lingua.
+- Un clic sulla barra del percorso sceglie solo il lato. Inserisci
+  percorso è ora nel menu contestuale.
+- I file nuovi ed eliminati compaiono da soli nella lista.
+- La rotella scorre dalla posizione visibile, il cursore segue subito il
+  mouse.
+- Grandezza delle directory, nuovi temi colori e domanda prima di
+  sovrascrivere, anche estraendo.
+- Copia e disegno più veloci.
+
+Disattivare gli aggiornamenti
+-----------------------------
+  SetEnv SAVE DOpusUltimate.update off
+La versione precedente resta nel cassetto come DOpusUltimate_alt.
+
+Manuale completo (in inglese): Manual.guide

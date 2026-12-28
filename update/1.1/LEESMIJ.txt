@@ -1,0 +1,39 @@
+DOpus Ultimate 1.1 (28 december 2026)
+=====================================
+
+Bestandsbeheer met twee vensters voor de Vampire V4 (68080), door
+tommysammy.
+
+Vereisten
+---------
+- Vampire V4 met AmigaOS 3.2, scherm met 15, 16 of 24 bit
+- Archieven: xadmaster.library, en lha, lzx, zip of 7za in C:
+- Updates: TCP/IP (bijv. Roadshow) en AmiSSL 5
+
+Installatie
+-----------
+- Kopieer de lade DOpusUltimate naar een plek naar keuze.
+- Kopieer hem gewoon over een oude versie heen. Instellingen, bladwijzers
+  en eigen knoppen blijven bewaard.
+
+Nieuw in 1.1
+------------
+- Updates komen vanzelf: bij de start zoekt DOpus een nieuwere versie,
+  controleert die en installeert haar. Ze is actief vanaf de volgende
+  start.
+- Negen talen, te wisselen met rechtsklik in de lijst, Taal.
+- Een klik op de balk met het pad kiest alleen de kant. Pad invoeren
+  staat nu in het contextmenu.
+- Nieuwe en gewiste bestanden verschijnen vanzelf in de lijst.
+- Het muiswiel rolt vanaf de zichtbare plek, de schuif volgt de muis
+  meteen.
+- Mapgroottes, nieuwe kleurthema's en een vraag voor het overschrijven,
+  ook bij uitpakken.
+- Kopiëren en tekenen zijn sneller.
+
+Updates uitschakelen
+--------------------
+  SetEnv SAVE DOpusUltimate.update off
+De vorige versie blijft als DOpusUltimate_alt in de lade.
+
+Volledige handleiding (Engels): Manual.guide
