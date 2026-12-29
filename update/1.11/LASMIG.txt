@@ -1,0 +1,43 @@
+DOpus Ultimate 1.11 (29 december 2026)
+======================================
+
+Filhanterare med två fönster för Vampire V4 (68080), av tommysammy.
+
+Krav
+----
+- Vampire V4 med AmigaOS 3.2, skärm med 15, 16 eller 24 bitar
+- Arkiv: xadmaster.library, samt lha, lzx, zip eller 7za i C:
+- Uppdateringar: TCP/IP (t.ex. Roadshow) och AmiSSL 5
+
+Installation
+------------
+- Kopiera lådan DOpusUltimate vart du vill.
+- Kopiera den bara över en gammal version. Inställningar, bokmärken och
+  egna knappar finns kvar.
+
+Nytt i 1.11
+-----------
+- DOpus kan köras på en egen skärm: högerklicka i listan, Egen skärm.
+  Vänster Amiga+M bläddrar dit.
+
+Nytt i 1.1
+----------
+- Uppdateringar kommer av sig själva: vid start söker DOpus efter en
+  nyare version, kontrollerar den och installerar den. Den gäller från
+  nästa start.
+- Nio språk, byts med högerklick i listan, Språk.
+- Ett klick på sökvägens rad väljer bara sidan. Ange sökväg finns nu i
+  snabbmenyn.
+- Nya och raderade filer visas av sig själva i listan.
+- Mushjulet rullar från den synliga platsen, reglaget följer musen
+  direkt.
+- Katalogstorlekar, nya färgteman och en fråga före överskrivning, även
+  vid uppackning.
+- Kopiering och ritning är snabbare.
+
+Stänga av uppdateringar
+-----------------------
+  SetEnv SAVE DOpusUltimate.update off
+Den förra versionen ligger kvar i lådan som DOpusUltimate_alt.
+
+Fullständig manual (engelska): Manual.guide
