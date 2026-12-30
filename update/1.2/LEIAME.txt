@@ -1,0 +1,62 @@
+DOpus Ultimate 1.2 (29 de dezembro de 2026)
+===========================================
+
+Gestor de ficheiros de dois painéis para a Vampire V4 (68080), por
+tommysammy.
+
+Requisitos
+----------
+- Vampire V4 com AmigaOS 3.2, ecrã de 15, 16 ou 24 bits
+- Arquivos: xadmaster.library, e lha, lzx, zip ou 7za em C:
+- Atualizações: TCP/IP (p. ex. Roadshow) e AmiSSL 5
+
+Instalação
+----------
+- Copiar a gaveta DOpusUltimate para onde quiser.
+- Basta copiar por cima de uma versão antiga. Definições, favoritos e
+  botões próprios mantêm-se.
+
+Novo na 1.2
+-----------
+- Procurar (Amiga+F): por nome e por texto nos ficheiros. Os resultados
+  são uma lista para copiar, apagar e renomear.
+- Lixo: Apagar move para o lixo, Amiga+Z recupera. Com Shift apaga
+  definitivamente.
+- Escrever letras salta para o item correspondente.
+- As cópias são relidas e comparadas. Desligar: clique direito na lista,
+  Definições, Verificar cópias.
+- Sincronizar mostra primeiro o que copiaria e substituiria.
+- Renomear vários itens de uma vez, com pré-visualização.
+- As cópias grandes correm em segundo plano, o DOpus continua utilizável.
+  Cada tarefa tem a sua linha por baixo das listas, com um X para a
+  cancelar; a lista mostra o que está pronto e o que está a ser copiado.
+- Guardar backups com origem, destino e exceções, iniciar com Amiga+B.
+- Procurar duplicados: clique direito na lista.
+- Idioma, cores, ecrã e atualizações estão agora em Definições.
+- Após uma atualização, o DOpus mostra sozinho as novidades.
+
+Novo na 1.11
+------------
+- O DOpus pode correr num ecrã próprio: clique direito na lista,
+  Definições, Ecrã próprio. Amiga esquerda+M muda para ele.
+
+Novo na 1.1
+-----------
+- As atualizações chegam sozinhas: ao iniciar, o DOpus procura uma versão
+  mais nova, verifica-a e instala-a. Fica ativa no início seguinte.
+- Nove idiomas, muda-se com clique direito na lista, Definições, Idioma.
+- Um clique na barra do caminho só escolhe o lado. Digitar caminho está
+  agora no menu de contexto.
+- Ficheiros novos e apagados aparecem sozinhos na lista.
+- A roda do rato move-se a partir da posição visível e a barra segue logo
+  o rato.
+- Tamanho das pastas, novos temas de cores e pergunta antes de
+  substituir, também ao extrair.
+- Cópia e desenho mais rápidos.
+
+Desligar as atualizações
+------------------------
+  SetEnv SAVE DOpusUltimate.update off
+A versão anterior fica na gaveta como DOpusUltimate_alt.
+
+Manual completo (em inglês): Manual.guide

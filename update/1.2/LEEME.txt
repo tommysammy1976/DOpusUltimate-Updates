@@ -1,0 +1,65 @@
+DOpus Ultimate 1.2 (29 de diciembre de 2026)
+============================================
+
+Gestor de archivos de dos paneles para la Vampire V4 (68080), por
+tommysammy.
+
+Requisitos
+----------
+- Vampire V4 con AmigaOS 3.2, pantalla de 15, 16 o 24 bits
+- Archivos comprimidos: xadmaster.library, y lha, lzx, zip o 7za en C:
+- Actualizaciones: TCP/IP (p. ej. Roadshow) y AmiSSL 5
+
+Instalación
+-----------
+- Copiar el cajón DOpusUltimate donde se quiera.
+- Basta copiarlo sobre una versión antigua. Se conservan ajustes,
+  marcadores y botones propios.
+
+Novedades de la 1.2
+-------------------
+- Buscar (Amiga+F): por nombre y por texto dentro de los archivos. Los
+  resultados son una lista para copiar, borrar y renombrar.
+- Papelera: Borrar mueve a la papelera, Amiga+Z recupera. Con Shift se
+  borra definitivamente.
+- Al teclear letras se salta a la entrada que coincide.
+- Las copias se releen y comparan. Para desactivarlo: clic derecho en la
+  lista, Ajustes, Comprobar copias.
+- Sincronizar muestra primero lo que copiaría y reemplazaría.
+- Renombrar varias entradas a la vez, con vista previa.
+- Las copias grandes van en segundo plano, DOpus sigue utilizable. Cada
+  tarea tiene su línea bajo las listas, con una X para cancelarla; la
+  lista muestra lo terminado y lo que se copia ahora.
+- Guardar copias de seguridad con origen, destino y excepciones,
+  iniciarlas con Amiga+B.
+- Buscar duplicados: clic derecho en la lista.
+- Idioma, colores, pantalla y actualizaciones están ahora en Ajustes.
+- Tras una actualización, DOpus muestra por sí mismo las novedades.
+
+Novedades de la 1.11
+--------------------
+- DOpus puede funcionar en su propia pantalla: clic derecho en la lista,
+  Ajustes, Pantalla propia. Amiga izquierda+M cambia a ella.
+
+Novedades de la 1.1
+-------------------
+- Las actualizaciones llegan solas: al iniciar, DOpus busca una versión
+  más nueva, la comprueba y la instala. Queda activa en el siguiente
+  inicio.
+- Nueve idiomas, se cambian con clic derecho en la lista, Ajustes,
+  Idioma.
+- Un clic en la barra de la ruta solo elige el lado. Introducir ruta está
+  ahora en el menú contextual.
+- Los archivos nuevos y borrados aparecen solos en la lista.
+- La rueda del ratón se mueve desde la posición visible y la barra sigue
+  al ratón al instante.
+- Tamaños de directorios, nuevos temas de colores y pregunta antes de
+  sobrescribir, también al extraer.
+- Copia y dibujo más rápidos.
+
+Desactivar las actualizaciones
+------------------------------
+  SetEnv SAVE DOpusUltimate.update off
+La versión anterior queda en el cajón como DOpusUltimate_alt.
+
+Manual completo (en inglés): Manual.guide

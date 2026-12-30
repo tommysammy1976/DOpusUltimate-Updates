@@ -1,0 +1,66 @@
+DOpus Ultimate 1.2 (29. Dezember 2026)
+======================================
+
+Zweifenster-Dateimanager für die Vampire V4 (68080), von tommysammy.
+
+Voraussetzungen
+---------------
+- Vampire V4 mit AmigaOS 3.2, Bildschirm mit 15, 16 oder 24 Bit
+- Archive: xadmaster.library, dazu lha, lzx, zip oder 7za in C:
+- Updates: TCP/IP (z. B. Roadshow) und AmiSSL 5
+
+Installation
+------------
+- Die Schublade DOpusUltimate an einen beliebigen Ort kopieren.
+- Über eine alte Version einfach drüberkopieren. Einstellungen,
+  Lesezeichen und eigene Knöpfe bleiben erhalten.
+
+Neu in 1.2
+----------
+- Suchen (Amiga+F): nach Name und nach Text in Dateien. Die Treffer sind
+  eine Liste zum Kopieren, Löschen, Umbenennen.
+- Papierkorb: Löschen legt in den Papierkorb, Amiga+Z holt zurück. Mit
+  Shift wird endgültig gelöscht.
+- Lostippen: Buchstaben springen zum passenden Eintrag.
+- Kopien werden zurückgelesen und verglichen. Abschalten: Rechtsklick in
+  die Liste, Einstellungen, Kopien prüfen.
+- Der Abgleich zeigt erst, was er kopieren und ersetzen würde.
+- Mehrere Einträge auf einmal umbenennen, mit Vorschau.
+- Große Kopien laufen im Hintergrund, DOpus bleibt bedienbar. Jeder
+  Auftrag steht unter den Listen und hat ein X zum Abbrechen; in der
+  Liste siehst du, was fertig ist und was gerade kopiert wird.
+- Backups mit Quelle, Ziel und Ausnahmen speichern und mit Amiga+B
+  starten.
+- Doppelte Dateien finden: Rechtsklick in die Liste.
+- Sprache, Farben, Bildschirm und Updates stehen jetzt unter
+  Einstellungen.
+- Nach einem Update zeigt DOpus von selbst, was neu ist.
+
+Neu in 1.11
+-----------
+- DOpus kann auf einem eigenen Bildschirm laufen: Rechtsklick in die
+  Liste, Einstellungen, Auf eigenen Bildschirm. Linke Amiga-Taste+M
+  blättert dorthin.
+
+Neu in 1.1
+----------
+- Updates kommen von selbst: Beim Start sucht DOpus nach einer neueren
+  Version, prüft sie und baut sie ein. Aktiv wird sie beim nächsten
+  Start.
+- Neun Sprachen, umschaltbar mit Rechtsklick in die Liste, Einstellungen,
+  Sprache.
+- Klick auf den Balken mit dem Pfad wählt nur noch die Seite. Pfad
+  eingeben steht jetzt im Kontextmenü.
+- Neue und gelöschte Dateien erscheinen von selbst in der Liste.
+- Das Mausrad rollt ab der sichtbaren Stelle, der Schieber folgt der Maus
+  sofort.
+- Verzeichnisgrößen, neue Farbthemen und Rückfrage vor dem Überschreiben,
+  auch beim Entpacken.
+- Kopieren und Zeichnen sind schneller.
+
+Updates abschalten
+------------------
+  SetEnv SAVE DOpusUltimate.update off
+Die vorige Version bleibt als DOpusUltimate_alt im Ordner.
+
+Ausführliche Anleitung: Anleitung.guide

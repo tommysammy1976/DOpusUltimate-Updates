@@ -1,0 +1,61 @@
+DOpus Ultimate 1.2 (29 grudnia 2026)
+====================================
+
+Dwupanelowy menedzer plikow dla Vampire V4 (68080), autor: tommysammy.
+
+Wymagania
+---------
+- Vampire V4 z AmigaOS 3.2, ekran 15, 16 lub 24 bity
+- Archiwa: xadmaster.library oraz lha, lzx, zip lub 7za w C:
+- Aktualizacje: TCP/IP (np. Roadshow) i AmiSSL 5
+
+Instalacja
+----------
+- Skopiuj szuflade DOpusUltimate w dowolne miejsce.
+- Starsza wersje wystarczy nadpisac. Ustawienia, zakladki i wlasne
+  przyciski zostaja.
+
+Nowosci w 1.2
+-------------
+- Szukanie (Amiga+F): po nazwie i po tekscie w plikach. Wyniki to lista,
+  z ktorej mozna kopiowac, usuwac i zmieniac nazwy.
+- Kosz: Usun przenosi do kosza, Amiga+Z przywraca. Z klawiszem Shift
+  usuwa na stale.
+- Wpisanie liter przeskakuje do pasujacej pozycji.
+- Kopie sa odczytywane i porownywane. Wylaczanie: prawy klik na liscie,
+  Ustawienia, Sprawdzaj kopie.
+- Synchro najpierw pokazuje, co skopiuje i zastapi.
+- Zmiana nazw wielu pozycji naraz, z podgladem.
+- Duze kopie dzialaja w tle, DOpus pozostaje dostepny. Kazde zadanie ma
+  swoj wiersz pod listami i X do przerwania; lista pokazuje, co gotowe i
+  co jest wlasnie kopiowane.
+- Kopie zapasowe ze zrodlem, celem i wyjatkami, start: Amiga+B.
+- Szukanie duplikatow: prawy klik na liscie.
+- Jezyk, kolory, ekran i aktualizacje sa teraz w Ustawieniach.
+- Po aktualizacji DOpus sam pokazuje, co nowego.
+
+Nowosci w 1.11
+--------------
+- DOpus moze dzialac na wlasnym ekranie: prawy klik na liscie,
+  Ustawienia, Wlasny ekran. Lewa Amiga+M przelacza na niego.
+
+Nowosci w 1.1
+-------------
+- Aktualizacje przychodza same: przy starcie DOpus szuka nowszej wersji,
+  sprawdza ja i instaluje. Dziala od nastepnego startu.
+- Dziewiec jezykow, zmiana prawym klikiem na liscie, Ustawienia, Jezyk.
+- Klik na pasku sciezki tylko wybiera strone. Podaj sciezke jest teraz w
+  menu kontekstowym.
+- Nowe i usuniete pliki same pojawiaja sie na liscie.
+- Kolko myszy przewija od widocznego miejsca, suwak od razu podaza za
+  mysza.
+- Rozmiary katalogow, nowe motywy kolorow i pytanie przed nadpisaniem,
+  takze przy rozpakowaniu.
+- Szybsze kopiowanie i rysowanie.
+
+Wylaczenie aktualizacji
+-----------------------
+  SetEnv SAVE DOpusUltimate.update off
+Poprzednia wersja zostaje w szufladzie jako DOpusUltimate_alt.
+
+Pelna instrukcja (po angielsku): Manual.guide

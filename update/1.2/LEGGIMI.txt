@@ -1,0 +1,63 @@
+DOpus Ultimate 1.2 (29 dicembre 2026)
+=====================================
+
+Gestore di file a due finestre per la Vampire V4 (68080), di tommysammy.
+
+Requisiti
+---------
+- Vampire V4 con AmigaOS 3.2, schermo a 15, 16 o 24 bit
+- Archivi: xadmaster.library, e lha, lzx, zip o 7za in C:
+- Aggiornamenti: TCP/IP (p. es. Roadshow) e AmiSSL 5
+
+Installazione
+-------------
+- Copiare il cassetto DOpusUltimate dove si vuole.
+- Basta copiarlo sopra una versione vecchia. Impostazioni, segnalibri e
+  pulsanti personali restano.
+
+Novità della 1.2
+----------------
+- Cerca (Amiga+F): per nome e per testo nei file. I risultati sono una
+  lista da cui copiare, eliminare, rinominare.
+- Cestino: Elimina sposta nel cestino, Amiga+Z recupera. Con Shift si
+  elimina definitivamente.
+- Digitando lettere si salta alla voce corrispondente.
+- Le copie vengono rilette e confrontate. Per disattivare: clic destro
+  nella lista, Impostazioni, Verifica copie.
+- Sincronizza mostra prima cosa copierebbe e sostituirebbe.
+- Rinominare più voci insieme, con anteprima.
+- Le copie grandi vanno in background, DOpus resta utilizzabile. Ogni
+  operazione ha la sua riga sotto le liste, con una X per annullarla; la
+  lista mostra che cosa è finito e che cosa si sta copiando.
+- Salvare backup con origine, destinazione ed eccezioni, avviarli con
+  Amiga+B.
+- Trovare file doppi: clic destro nella lista.
+- Lingua, colori, schermo e aggiornamenti sono ora in Impostazioni.
+- Dopo un aggiornamento DOpus mostra da solo le novità.
+
+Novità della 1.11
+-----------------
+- DOpus può girare su uno schermo proprio: clic destro nella lista,
+  Impostazioni, Schermo proprio. Amiga sinistro+M passa a esso.
+
+Novità della 1.1
+----------------
+- Gli aggiornamenti arrivano da soli: all'avvio DOpus cerca una versione
+  più recente, la controlla e la installa. È attiva dal prossimo avvio.
+- Nove lingue, si cambiano con clic destro nella lista, Impostazioni,
+  Lingua.
+- Un clic sulla barra del percorso sceglie solo il lato. Inserisci
+  percorso è ora nel menu contestuale.
+- I file nuovi ed eliminati compaiono da soli nella lista.
+- La rotella scorre dalla posizione visibile, il cursore segue subito il
+  mouse.
+- Grandezza delle directory, nuovi temi colori e domanda prima di
+  sovrascrivere, anche estraendo.
+- Copia e disegno più veloci.
+
+Disattivare gli aggiornamenti
+-----------------------------
+  SetEnv SAVE DOpusUltimate.update off
+La versione precedente resta nel cassetto come DOpusUltimate_alt.
+
+Manuale completo (in inglese): Manual.guide
